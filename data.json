@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-06T20:50:57+08:00",
-  "last_collection_at": "2026-11-06T21:39:41+08:00",
+  "updated_at": "2026-12-01T11:49:30+08:00",
+  "last_collection_at": "2026-12-01T11:49:30+08:00",
   "last_success_at": "2026-11-06T21:39:41+08:00",
   "companies": [
     {
@@ -2100,9 +2100,331 @@
       "continuous": false,
       "added_at": "2026-11-06",
       "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-dbdb9cbf6470",
+      "company": "deep",
+      "category": "pr",
+      "title": "云深处科技高交会首秀：以全栈能力助推具身智能规模化落地",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-27",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/38.html",
+          "title": "云深处科技高交会首秀：以全栈能力助推具身智能规模化落地",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-27",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-daa14e578867",
+      "company": "deep",
+      "category": "pr",
+      "title": "云深处科技机器狗&quot;上岗&quot;畜牧场 开启牧场智慧巡检新模式",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-21",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/37.html",
+          "title": "云深处科技机器狗&quot;上岗&quot;畜牧场 开启牧场智慧巡检新模式",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-21",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-7493c9d93525",
+      "company": "deep",
+      "category": "pr",
+      "title": "云深处科技与中国铁塔北京分公司签署战略合作协议 共探具身智能行业应用新赛道",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-11",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/33.html",
+          "title": "云深处科技与中国铁塔北京分公司签署战略合作协议 共探具身智能行业应用新赛道",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-11",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-61980d81ca5f",
+      "company": "deep",
+      "category": "product",
+      "title": "行业引领！云深处科技参与多项国家能源局“人工智能 +” 能源试点项目",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-11",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/32.html",
+          "title": "行业引领！云深处科技参与多项国家能源局“人工智能 +” 能源试点项目",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-11",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-f3e4d69d5803",
+      "company": "deep",
+      "category": "pr",
+      "title": "云深处科技获2026世界互联网大会杰出贡献奖",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-03",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/34.html",
+          "title": "云深处科技获2026世界互联网大会杰出贡献奖",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-03",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-dd35a3c7d4b2",
+      "company": "deep",
+      "category": "product",
+      "title": "更大负载，更强通行：云深处科技四足机器人绝影X50正式发布",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-07",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.deeprobotics.cn/news/detail/31.html",
+          "title": "更大负载，更强通行：云深处科技四足机器人绝影X50正式发布",
+          "publisher": "云深处官网",
+          "published_at": "2026-11-07",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.deeprobotics.cn/",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "云深处官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-3db5592583d1",
+      "company": "boston",
+      "category": "pr",
+      "title": "Boston Dynamics & GlobalFoundries Expand Robotics Collaboration",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-17",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
+          "title": "Boston Dynamics & GlobalFoundries Expand Robotics Collaboration",
+          "publisher": "Boston Dynamics 官网",
+          "published_at": "2026-11-17",
+          "kind": "article"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-8e2c42a166c2",
+      "company": "fourier",
+      "category": "pr",
+      "title": "傅利叶GR-3首次亮相MEDICA，智能机器人重塑康养陪伴",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-18",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://www.fftai.com/fourier/article/2122993482026000385",
+          "title": "傅利叶GR-3首次亮相MEDICA，智能机器人重塑康养陪伴",
+          "publisher": "傅利叶官网",
+          "published_at": "2026-11-18",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.fftai.com/fourier/newsroom",
+          "title": "官网新闻列表",
+          "publisher": "傅利叶官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-01",
+      "notes": "官网公开新闻接口采集并自动归类，事实与归类待核实。日期为官网列表展示日期，不等同于事件发生日。公司数据和领先性表述为公司口径。"
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-01T11:49:30+08:00",
+      "window": "2026-10-25 至 2026-12-01",
+      "added": 8,
+      "status": "部分来源需维护",
+      "ok_sources": 6,
+      "total_sources": 7,
+      "sources": [
+        {
+          "company": "unitree",
+          "state": "成功（窗口内无新增）",
+          "count": 0,
+          "dated": 11,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "deep",
+          "state": "成功",
+          "count": 6,
+          "dated": 6,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "boston",
+          "state": "成功",
+          "count": 2,
+          "dated": 7,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "agibot",
+          "state": "入口需维护",
+          "count": 0,
+          "dated": 0,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": "页面无可解析的新闻链接（可能需要动态接口）"
+        },
+        {
+          "company": "ubtech",
+          "state": "成功（窗口内无新增）",
+          "count": 0,
+          "dated": 3,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "galbot",
+          "state": "成功（窗口内无新增）",
+          "count": 0,
+          "dated": 5,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "fourier",
+          "state": "成功",
+          "count": 1,
+          "dated": 1,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        }
+      ]
+    },
     {
       "at": "2026-11-06T21:39:41+08:00",
       "window": "2026-09-24 至 2026-11-06",
