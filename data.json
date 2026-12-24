@@ -2957,6 +2957,248 @@
       "continuous": false,
       "added_at": "2026-12-24",
       "notes": "官网公开新闻接口采集并自动归类，事实与归类待核实。日期为官网列表展示日期，不等同于事件发生日。公司数据和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-cbbded7430d8",
+      "company": "boston",
+      "category": "pr",
+      "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+      "summary": "",
+      "year": 2026,
+      "month": 12,
+      "date": "2026-12-15",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+          "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+          "publisher": "Boston Dynamics 官网",
+          "published_at": "2026-12-15",
+          "kind": "article"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-3a53f36982ca",
+      "company": "boston",
+      "category": "pr",
+      "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+      "summary": "",
+      "year": 2026,
+      "month": 12,
+      "date": "2026-12-02",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/",
+          "title": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+          "publisher": "Boston Dynamics 官网",
+          "published_at": "2026-12-02",
+          "kind": "article"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-1f0bfb83a3ce",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+      "summary": "",
+      "year": 2026,
+      "month": 12,
+      "date": "2026-12-10",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/znVMM6fUe37ZriYwdyJ2wQ",
+          "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+          "publisher": "优必选官网",
+          "published_at": "2026-12-10",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-d17e11a38320",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "优必选全新一代Walker S3：从成本到智能，全面进化",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-29",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/RkMV2SJTCAplcf0cXg1x3A",
+          "title": "优必选全新一代Walker S3：从成本到智能，全面进化",
+          "publisher": "优必选官网",
+          "published_at": "2026-11-29",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-9cc9d0d04fa8",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "周剑2026 APEC分享：人形机器人赋能亚太制造业转型升级",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-17",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/uqzT23XVRRP6Ca8w5mbN-g",
+          "title": "周剑2026 APEC分享：人形机器人赋能亚太制造业转型升级",
+          "publisher": "优必选官网",
+          "published_at": "2026-11-17",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-15e3147657d8",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "优必选携手永达，首批400台超仿生人形机器人U1 Pro采购合同落地",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-11",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/zSuH5P3kQm_QW1fMCwSuEQ",
+          "title": "优必选携手永达，首批400台超仿生人形机器人U1 Pro采购合同落地",
+          "publisher": "优必选官网",
+          "published_at": "2026-11-11",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-3cf5983d9523",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "优必选与天翼电信终端全面战略合作，共推仿生人形机器人大规模市场应用",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-09",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/Fzv9VJ0XQai4W88LJKotqw",
+          "title": "优必选与天翼电信终端全面战略合作，共推仿生人形机器人大规模市场应用",
+          "publisher": "优必选官网",
+          "published_at": "2026-11-09",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
+    },
+    {
+      "id": "official-f5f62c0eb4cc",
+      "company": "ubtech",
+      "category": "pr",
+      "title": "张艺谋操刀，优必选与新华社联手打造全球首个仿生人形机器人新闻主播",
+      "summary": "",
+      "year": 2026,
+      "month": 11,
+      "date": "2026-11-06",
+      "date_basis": "publication",
+      "status": "collected",
+      "sources": [
+        {
+          "url": "https://mp.weixin.qq.com/s/FR3ZP7xlEsFS6iPQYxNZAQ",
+          "title": "张艺谋操刀，优必选与新华社联手打造全球首个仿生人形机器人新闻主播",
+          "publisher": "优必选官网",
+          "published_at": "2026-11-06",
+          "kind": "listing"
+        },
+        {
+          "url": "https://www.ubtrobot.com/cn/news-list",
+          "title": "官网新闻列表（含发布日期）",
+          "publisher": "优必选官网",
+          "published_at": null,
+          "kind": "listing"
+        }
+      ],
+      "origin": "official",
+      "continuous": false,
+      "added_at": "2026-12-24",
+      "notes": "官网标题自动采集并归类，事实与归类仍待核实。官网发布日期不等同于事件发生日期；数据、订单和领先性表述为公司口径。"
     }
   ],
   "runs": [
