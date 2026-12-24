@@ -5,8 +5,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # 02:00 UTC = 10:00 Asia/Shanghai, first day of every month.
-    - cron: '0 2 1 * *'
+    # 02:17 UTC = Monday 10:17 Asia/Shanghai; records stay grouped by month.
+    - cron: '17 2 * * 1'
 
 permissions:
   contents: write
@@ -35,17 +35,15 @@ jobs:
           python -m unittest discover -s tests -v
           python build.py
       - name: Collect official news
-        if: github.event_name != 'push'
         run: python update.py --cloud
-      - name: Enable schedule display after publishing
-        if: github.event_name == 'push'
+      - name: Set weekly schedule display and build
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
           p=Path('data.json')
           d=json.loads(p.read_text())
-          d['automation']={'enabled':True,'cadence':'每月 1 日 10:00','timezone':'Asia/Shanghai','state':'云端月度更新已启用'}
+          d['automation']={'enabled':True,'cadence':'每周一 10:17','timezone':'Asia/Shanghai','state':'云端每周更新已启用'}
           p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
           PY
           python build.py
