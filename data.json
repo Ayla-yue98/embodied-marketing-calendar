@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-24T16:43:08+08:00",
-  "last_collection_at": "2026-12-24T16:43:08+08:00",
-  "last_success_at": "2026-11-06T21:39:41+08:00",
+  "last_collection_at": "2026-12-24T16:48:27+08:00",
+  "last_success_at": "2026-12-24T16:48:27+08:00",
   "companies": [
     {
       "id": "unitree",
@@ -3202,6 +3202,79 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-24T16:48:27+08:00",
+      "window": "2026-10-25 至 2026-12-24",
+      "added": 0,
+      "status": "完成",
+      "ok_sources": 7,
+      "total_sources": 7,
+      "sources": [
+        {
+          "company": "unitree",
+          "state": "成功",
+          "count": 1,
+          "dated": 12,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "deep",
+          "state": "成功",
+          "count": 6,
+          "dated": 6,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "boston",
+          "state": "成功",
+          "count": 4,
+          "dated": 8,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "agibot",
+          "state": "成功",
+          "count": 10,
+          "dated": 10,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "ubtech",
+          "state": "成功（窗口内无新增）",
+          "count": 0,
+          "dated": 3,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "galbot",
+          "state": "备用入口成功",
+          "count": 4,
+          "dated": 4,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        },
+        {
+          "company": "fourier",
+          "state": "成功",
+          "count": 3,
+          "dated": 3,
+          "skipped_future": 0,
+          "no_date": 0,
+          "error": null
+        }
+      ]
+    },
     {
       "at": "2026-12-24T16:43:08+08:00",
       "window": "2026-10-25 至 2026-12-24",
