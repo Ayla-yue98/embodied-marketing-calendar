@@ -65,7 +65,7 @@
   function about() {
     const a=data.automation;
     const runs=data.runs||[];
-    $('about-content').innerHTML=`<p>每月补充七家公司公开发布的营销动作，保留历史年份，并记录采集时间和出处。</p><h3>月度更新</h3><p>${esc(a.state)} · ${esc(a.cadence)}（北京时间）。${a.enabled?'由线上定时任务采集官网新闻并重新发布页面。':'完成网站发布与定时任务配置后启用。'} 官网采集自动归类；原稿核实和事件日期校正需另行审核。</p><h3>三类口径</h3><p><b>品牌营销：</b>面向大众、用户与开发者心智，包含演出、赛事、联名、互动展示与内容传播。<br><b>公关 / PR：</b>面向信任与信用，包含合作、融资、获奖、认证、高管发声与组织变化。<br><b>产品营销：</b>面向卖点与转化，包含发布、预售、实测、量产、交付与渠道。</p><h3>可信度与时间</h3><p>「原稿待核实」为附件导入内容；「官网采集」为公开官网记录，事实与自动归类尚待复核；「已人工核实」需逐条审阅并补充依据。官网日期是发布日期，不能直接等同于事件发生日。公司披露的销量、订单、领先性表述不代表独立验证。</p><h3>最近采集</h3>${runs.length?runs.slice(0,6).map(r=>`<div class="run-item">${esc(r.at.slice(0,10))} · 新增 ${r.added} 条<small>${esc(r.status)} · ${r.ok_sources}/${r.total_sources} 个入口成功${r.window?' · 检索 '+esc(r.window):''}</small>${(r.sources||[]).map(s=>`<div class="source-health"><span>${esc(companies[s.company]?.name||s.company)}</span><span>${esc(s.state)} · ${s.count??0} 条${s.error?' · '+esc(s.error):''}</span></div>`).join('')}</div>`).join(''):'<p>尚未运行线上采集任务。</p>'}<h3>原稿导入</h3><p>${esc(data.import.filename)}<br>${esc(data.import.imported_at)} 导入 ${data.import.records} 条公司明细。原稿内的行业判断未作为已核实结论发布。</p>`;
+    $('about-content').innerHTML=`<p>定期补充七家公司公开发布的营销动作，按月归档，保留历史年份，并记录采集时间和出处。</p><h3>自动更新</h3><p>${esc(a.state)} · ${esc(a.cadence)}（北京时间）。${a.enabled?'由线上定时任务采集官网新闻并重新发布页面。':'完成网站发布与定时任务配置后启用。'} 官网采集自动归类；原稿核实和事件日期校正需另行审核。</p><h3>三类口径</h3><p><b>品牌营销：</b>面向大众、用户与开发者心智，包含演出、赛事、联名、互动展示与内容传播。<br><b>公关 / PR：</b>面向信任与信用，包含合作、融资、获奖、认证、高管发声与组织变化。<br><b>产品营销：</b>面向卖点与转化，包含发布、预售、实测、量产、交付与渠道。</p><h3>可信度与时间</h3><p>「原稿待核实」为附件导入内容；「官网采集」为公开官网记录，事实与自动归类尚待复核；「已人工核实」需逐条审阅并补充依据。官网日期是发布日期，不能直接等同于事件发生日。公司披露的销量、订单、领先性表述不代表独立验证。</p><h3>最近采集</h3>${runs.length?runs.slice(0,6).map(r=>`<div class="run-item">${esc(r.at.slice(0,10))} · 新增 ${r.added} 条<small>${esc(r.status)} · ${r.ok_sources}/${r.total_sources} 个入口成功${r.window?' · 检索 '+esc(r.window):''}</small>${(r.sources||[]).map(s=>`<div class="source-health"><span>${esc(companies[s.company]?.name||s.company)}</span><span>${esc(s.state)} · ${s.count??0} 条${s.error?' · '+esc(s.error):''}</span></div>`).join('')}</div>`).join(''):'<p>尚未运行线上采集任务。</p>'}<h3>原稿导入</h3><p>${esc(data.import.filename)}<br>${esc(data.import.imported_at)} 导入 ${data.import.records} 条公司明细。原稿内的行业判断未作为已核实结论发布。</p>`;
     $('about-dialog').showModal();
   }
   function exportCSV() {
@@ -78,6 +78,7 @@
   }
   $('year').innerHTML='<option value="all">跨年同月参考</option>'+years.map(y=>`<option value="${y}">${y} 年</option>`).join('');
   $('updated-date').textContent=data.updated_at.slice(0,10).replace(/-/g,'.');
+  $('automation-state').previousElementSibling.textContent='自动采集';
   $('automation-state').textContent=data.automation.state;
   document.addEventListener('click',ev=>{
     const co=ev.target.closest('[data-company]');if(co){state.company=co.dataset.company;render();return;}
